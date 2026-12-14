@@ -19,7 +19,7 @@
     <flatc.version>${flatbuffers-java.version}</flatc.version>
     <flatc.directory>${project.basedir}/.flatbuffers</flatc.directory>
     <flatc.output.directory>${project.build.directory}/generated-sources/flatbuffers</flatc.output.directory>
-    <protobuf-java.version>4.36.2</protobuf-java.version>
+    <protobuf-java.version>4.37.0</protobuf-java.version>
   </properties>
   <dependencies>
 	<dependency>
